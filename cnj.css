@@ -1,0 +1,113 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Bold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+
+	html{
+		font-family: 'Pretendard-Regular';
+		font-size: 20px;
+		text-align: center;
+
+	}
+
+	h1{font-family: 'Pretendard-Bold';
+		font-size: 2.5rem;
+		text-align: center;
+		}
+
+
+.wrap {
+		margin: auto;
+        width: 800px;
+        
+    }
+
+.intro{
+		margin-top: 150px;
+}
+
+input[type=number] {
+	width: 130px;
+	height: 35px;
+	font-size: 1.5rem;
+	border: 0;
+	border-radius: 2rem;
+	outline: none;
+	background: #F0F0F0;
+
+	text-align: center;
+	padding-top: 6.5px;
+	padding-bottom: 6.5px;
+
+
+
+}
+
+input::placeholder {
+	opacity: 0.3;
+	color: black;
+	font-size: 1.5rem;
+	
+}
+
+.button {
+  background: #000; 
+  border: none;
+  border-radius: 2rem;
+  color: white;
+  padding: 12px 36px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1rem;
+  font-family: 'Pretendard-SemiBold';
+
+  cursor: pointer;
+}
+
+.button:hover{
+
+	background: orange;
+	color: #000;
+	transition: 1s cubic-bezier(0.02, 1.25, 1, 1);
+
+}
+
+
+#result {
+	width: 200px;
+	height: 200px;
+	font-size: 6rem;
+
+	color: orange;
+	border: 0;
+	outline: none;
+	background: none;
+	text-align: center;
+	pointer-events : none;
+
+	text-decoration: underline wavy 2px;
+
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+

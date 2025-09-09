@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>noodle-jogging</title>
+  <link rel="stylesheet" href="./cnj.css" >
+
+  <style>
+  
+.firstSpan {
+  color:orange;
+  cursor: pointer;
+  text-decoration: underline wavy 2px;
+}
+    
+.firstSpan .secondSpan {
+  opacity: 0;
+ 
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 10px;
+   -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  color: gray;
+
+  font-weight: normal;
+  font-family: 'Pretendard-Regular';
+  text-align: left;
+  font-size: 0.8rem;
+  padding: 5px 0;
+
+  position: absolute;
+  z-index: 1;
+  top: 11%;
+  left: 25%;
+
+
+}
+    
+.firstSpan:hover .secondSpan {
+  opacity: 1;
+  transition: 1s cubic-bezier(0.02, 1.25, 1, 1);
+}
+
+/*구분*/
+
+.T-Span {
+  color:orange;
+  cursor: pointer;
+  text-decoration: underline wavy 2px;
+ 
+}
+    
+.T-Span .F-Span {
+  opacity: 0;
+ 
+   background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 10px;
+   -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+
+  color: black;
+  font-weight: normal;
+  font-family: 'Pretendard-Regular';
+  text-align: left;
+  font-size: 0.8rem;
+  padding: 8px 10px;
+
+  position: absolute;
+  z-index: 1;
+  top: 8%;
+  left: 35%;
+}
+    
+.T-Span:hover .F-Span {
+  opacity: 1;
+  transition: 1s cubic-bezier(0.02, 1.25, 1, 1);
+}
+
+.gray {color: #616161;}
+
+  </style>
+</head>
+
+<body class="wrap">
+  <div class="intro">
+    <h1><span class="firstSpan">컵라면<span class="secondSpan">컵라면 소컵 1개의<br> 평균 열량은 약 300kcal.</span></span>을 먹고 칼로리를 모두 소비하려면<br> 
+    <span class="T-Span">얼마나<span class="F-Span">
+
+      <span class="gray">METs = 대사당량<br>
+      1MET = 분당 체중 1kg당 약 3.5ml의 산소가 소비되는 양<br> 
+      조깅의 METs ≒ 7<br>
+
+      분당소모칼로리 = METs X 3.5 X 체중 / 200 = kcal/min
+
+      <br>
+      컵라면 n개를 먹고 칼로리를 모두 소비하기 위해 조깅하는 데 드는 시간<br> 
+    </span>
+      =(300 * 컵개수) / (7 * 3.5 * 체중 / 200);
+
+
+    </span></span>
+     조깅해야할까?</h1>
+    
+    <div style="font-size: 26px;">
+      <br>약
+      <input type="number" id="result">분
+    </div><br><br><br>
+
+    <form>
+      <div style="margin-bottom: 10px;">
+        <input type="number" id="weight"
+        placeholder="체중">&nbsp
+        
+        <input type="number" id="cup"
+        placeholder="컵개수">
+        
+      </div>
+
+      <div>
+        <button class="button" type="button" onclick="myfunction()">계산하기</button>
+        <br><br>
+      </div>
+    </form>
+
+    
+      
+  </div>
+
+<script>
+
+  function myfunction() {
+    
+    let weight = Number(document.getElementById('weight').value);
+    let cup = Number(document.getElementById('cup').value);
+
+    let result = (300 * cup) / (7 * 3.5 * weight / 200);
+
+    
+  document.getElementById('result').value = Math.round(result);
+  
+  }
+
+
+</script>
+
+</body>
+
+</html>
